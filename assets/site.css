@@ -116,3 +116,4 @@ footer .fim{margin-left:0;text-align:left}
 }
 @media(max-width:600px){nav{gap:0 22px;padding-block:12px}nav .marca{flex:1 0 60%}nav .idioma{order:1}nav .marca~a:not(.idioma){order:2}nav a[href="#contato"]{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){nav.curta{gap:0 18px}nav.curta .marca{flex:1 0 auto}}
